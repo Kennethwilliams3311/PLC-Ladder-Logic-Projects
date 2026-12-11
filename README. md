@@ -1,0 +1,112 @@
+# PLC-Controlled Electro-Pneumatic Automation
+
+## 1. Project Overview
+
+This repository documents practical exercises in Programmable Logic Controller (PLC) programming and electro-pneumatic automation carried out as part of my Mechatronics Engineering studies.
+
+The practical sessions involved developing ladder logic programs using WinProLadder and implementing them with a Scientech 2470L Electro-Pneumatic Training Platform.
+
+## 2. Objectives
+
+- Understand PLC programming and ladder logic.
+- Implement automatic pneumatic cylinder control.
+- Develop sequential control operations for multiple cylinders.
+- Understand the interaction between electrical and pneumatic systems.
+- Gain practical experience with automation and control principles.
+
+## 3. Tools and Equipment
+
+| Tool/Equipment | Purpose |
+|---|---|
+| WinProLadder | PLC ladder logic programming |
+| Scientech 2470L | Electro-pneumatic training platform |
+| Pneumatic cylinders | Linear motion |
+| Solenoid valves | Pneumatic direction control |
+| Electrical control components | Control interfacing |
+
+## 4. Practical Exercises
+
+### 4.1 PLC Ladder Logic Programming
+
+Developed basic ladder logic programs using WinProLadder.
+
+Topics covered:
+
+- Normally Open (NO) and Normally Closed (NC) contacts.
+- Output coils.
+- Timers and counters.
+- AND, OR, NOT, NAND and NOR logic.
+- Jump and label instructions.
+
+### 4.2 Automatic Cylinder Extension and Retraction
+
+Implemented PLC-based control of pneumatic cylinder movement.
+
+The exercise involved automatic extension and retraction of a pneumatic cylinder.
+
+### 4.3 Sequential Control of Multiple Cylinders
+
+Developed ladder logic for the sequential operation of two or more pneumatic cylinders.
+
+The exercise demonstrated how PLC programming can coordinate multiple pneumatic actuators according to a predetermined sequence.
+
+## 5. Practical Implementation
+
+The ladder logic programs were implemented using the Scientech 2470L Electro-Pneumatic Training Platform.
+
+The practical work provided exposure to:
+
+- PLC-based electrical control.
+- Solenoid-operated pneumatic valves.
+- Pneumatic actuators.
+- Electro-pneumatic system connections.
+- Automatic and sequential cylinder operation.
+
+## 6. Project Evidence
+
+### PLC Ladder Logic Programs
+
+**Program 1**
+
+![PLC Program 1](images/plc-program-01.jpg)
+
+**Program 2**
+
+![PLC Program 2](images/plc-program-02.jpg)
+
+### Electro-Pneumatic Training Platform
+
+![Scientech Electro-Pneumatic Platform](images/electro-pneumatic-platform.webp)
+
+## 7. Skills Developed
+
+- PLC ladder logic programming.
+- Basic automation and control.
+- Electro-pneumatic systems.
+- Sequential control.
+- Electrical and pneumatic interfacing.
+- Practical engineering troubleshooting.
+
+## 8. Learning Outcomes
+
+These practical exercises improved my understanding of how PLCs interact with electrical and pneumatic components to perform automated operations.
+
+They also provided a foundation for further learning in industrial automation, control systems, and mechatronics engineering.
+
+## 9. Future Learning
+
+Areas I intend to explore further include:
+
+- Advanced PLC programming.
+- Sensor integration.
+- Motor control.
+- Human-Machine Interfaces (HMI).
+- Supervisory Control and Data Acquisition (SCADA).
+- PID control systems.
+- Industrial communication networks.
+
+---
+
+**Author:** Kenneth Williams  
+**Field:** Mechatronics Engineering  
+**Focus:** Automation and Control Engineering
