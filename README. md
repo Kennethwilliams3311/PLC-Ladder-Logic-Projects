@@ -4,102 +4,100 @@
 
 This repository documents practical exercises in Programmable Logic Controller (PLC) programming and electro-pneumatic automation carried out as part of my Mechatronics Engineering studies.
 
-The practical sessions involved developing ladder logic programs using WinProLadder and implementing them with a Scientech 2470L Electro-Pneumatic Training Platform.
+The practical sessions involved developing ladder logic programs using **WinProLadder** and implementing PLC-based control operations using the **Scientech 2470L Electro Pneumatic Platform**.
 
-## 2. Objectives
+The exercises focused on automatic pneumatic cylinder movement and the sequential operation of multiple pneumatic cylinders.
 
-- Understand PLC programming and ladder logic.
-- Implement automatic pneumatic cylinder control.
-- Develop sequential control operations for multiple cylinders.
+## 2. Project Objectives
+
+- Understand the fundamentals of PLC programming.
+- Develop and implement ladder logic programs.
+- Control automatic extension and retraction of pneumatic cylinders.
+- Implement sequential control of multiple pneumatic cylinders.
 - Understand the interaction between electrical and pneumatic systems.
 - Gain practical experience with automation and control principles.
 
 ## 3. Tools and Equipment
 
-| Tool/Equipment | Purpose |
+| Tools / Equipment | Application |
 |---|---|
 | WinProLadder | PLC ladder logic programming |
 | Scientech 2470L | Electro-pneumatic training platform |
-| Pneumatic cylinders | Linear motion |
-| Solenoid valves | Pneumatic direction control |
-| Electrical control components | Control interfacing |
+| Pneumatic cylinders | Linear motion and actuation |
+| Solenoid valves | Directional control of compressed air |
+| Air preparation unit | Air pressure regulation and preparation |
+| Electrical control components | Electrical control and interfacing |
 
-## 4. Practical Exercises
+## 4. PLC Programming
 
-### 4.1 PLC Ladder Logic Programming
+The ladder logic programs were developed using WinProLadder.
 
-Developed basic ladder logic programs using WinProLadder.
-
-Topics covered:
+### Programming Concepts Practised
 
 - Normally Open (NO) and Normally Closed (NC) contacts.
 - Output coils.
 - Timers and counters.
-- AND, OR, NOT, NAND and NOR logic.
+- AND, OR and NOT logic.
+- NAND and NOR logic.
 - Jump and label instructions.
 
-### 4.2 Automatic Cylinder Extension and Retraction
-
-Implemented PLC-based control of pneumatic cylinder movement.
-
-The exercise involved automatic extension and retraction of a pneumatic cylinder.
-
-### 4.3 Sequential Control of Multiple Cylinders
-
-Developed ladder logic for the sequential operation of two or more pneumatic cylinders.
-
-The exercise demonstrated how PLC programming can coordinate multiple pneumatic actuators according to a predetermined sequence.
-
-## 5. Practical Implementation
-
-The ladder logic programs were implemented using the Scientech 2470L Electro-Pneumatic Training Platform.
-
-The practical work provided exposure to:
-
-- PLC-based electrical control.
-- Solenoid-operated pneumatic valves.
-- Pneumatic actuators.
-- Electro-pneumatic system connections.
-- Automatic and sequential cylinder operation.
-
-## 6. Project Evidence
-
-### PLC Ladder Logic Programs
+### Program Screenshots
 
 **Program 1**
 
-![PLC Program 1](images/plc-program-01.jpg)
+![PLC Ladder Logic Program 1](plc-program-01.jpg.jpeg)
 
 **Program 2**
 
-![PLC Program 2](images/plc-program-02.jpg)
+![PLC Ladder Logic Program 2](plc-program-02.jpg.jpeg)
 
-### Electro-Pneumatic Training Platform
+## 5. Practical Electro-Pneumatic Implementation
 
-![Scientech Electro-Pneumatic Platform](images/electro-pneumatic-platform.webp)
+The PLC programming exercises were implemented using a Scientech 2470L Electro Pneumatic Platform.
 
-## 7. Skills Developed
+The practical work involved two major operations.
+
+### 5.1 Automatic Cylinder Extension and Retraction
+
+Implemented automatic extension and retraction of a pneumatic cylinder through PLC-based control.
+
+The exercise demonstrated how electrical control signals can operate pneumatic valves to produce controlled linear motion.
+
+### 5.2 Sequential Control of Multiple Cylinders
+
+Practised the sequential operation of two or more pneumatic cylinders.
+
+This involved coordinating cylinder movements according to predetermined operating sequences using PLC ladder logic.
+
+### Training Equipment
+
+![Scientech 2470L Electro Pneumatic Platform](electro-pneumatic-platform.webp.jpeg)
+
+*Scientech 2470L Electro Pneumatic Training Platform used during the practical sessions.*
+
+## 6. Skills and Knowledge Developed
 
 - PLC ladder logic programming.
 - Basic automation and control.
 - Electro-pneumatic systems.
-- Sequential control.
+- Pneumatic actuator control.
+- Sequential control systems.
 - Electrical and pneumatic interfacing.
 - Practical engineering troubleshooting.
 
-## 8. Learning Outcomes
+## 7. Learning Outcomes
 
-These practical exercises improved my understanding of how PLCs interact with electrical and pneumatic components to perform automated operations.
+The practical exercises strengthened my understanding of how programmable controllers interact with electrical and pneumatic components to achieve automated operations.
 
-They also provided a foundation for further learning in industrial automation, control systems, and mechatronics engineering.
+They also provided practical exposure to the application of PLCs in controlling individual actuators and coordinating multiple actuators in an automated system.
 
-## 9. Future Learning
+## 8. Areas for Further Development
 
-Areas I intend to explore further include:
+I intend to build on this experience by exploring:
 
 - Advanced PLC programming.
-- Sensor integration.
-- Motor control.
+- Industrial sensor integration.
+- Electric motor and drive control.
 - Human-Machine Interfaces (HMI).
 - Supervisory Control and Data Acquisition (SCADA).
 - PID control systems.
@@ -107,6 +105,6 @@ Areas I intend to explore further include:
 
 ---
 
-**Author:** Kenneth Williams  
-**Field:** Mechatronics Engineering  
-**Focus:** Automation and Control Engineering
+**Author:** Kenneth Williams
+**Discipline:** Mechatronics Engineering  
+**Area of Interest:** Automation and Control Engineering
